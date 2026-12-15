@@ -2,17 +2,17 @@
 <h1 align="center">Rium Notch</h1>
 <p align="center"><strong>macOS 노치에 담는 나만의 작업 공간</strong><br>음악, 에이전트 상태와 자주 쓰는 도구를 노치에서 만나는 오픈소스 앱</p>
 <p align="center"><a href="https://github.com/contentriumkorea/rium-notch/releases"><img src="https://img.shields.io/github/v/release/contentriumkorea/rium-notch" alt="Latest release"></a> <img src="https://img.shields.io/badge/macOS-14%2B%20%7C%20Apple%20silicon-blue" alt="macOS 14 이상, Apple silicon"> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License"></a></p>
-<p align="center"><a href="#빠르게-시작하기">설치하기</a> · <a href="https://github.com/contentriumkorea/rium-notch/releases/download/v1.0.13/Rium-Notch-v1.0.13-macOS-arm64.dmg">Mac 다운로드</a> · <a href="#사용-모습">사용 모습</a> · <a href="#적용-범위와-제한">상세 안내</a></p>
+<p align="center"><a href="#빠르게-시작하기">설치하기</a> · <a href="https://github.com/contentriumkorea/rium-notch/releases/download/v1.0.14/Rium-Notch-v1.0.14-macOS-arm64.dmg">Mac 다운로드</a> · <a href="#사용-모습">사용 모습</a> · <a href="#적용-범위와-제한">상세 안내</a></p>
 
 ---
 
 ## 빠르게 시작하기
 
-[![Rium Notch 1.0.13 다운로드](https://img.shields.io/badge/Rium%20Notch%201.0.13-Mac%20다운로드-1677d2?style=for-the-badge)](https://github.com/contentriumkorea/rium-notch/releases/download/v1.0.13/Rium-Notch-v1.0.13-macOS-arm64.dmg)
+[![Rium Notch 1.0.14 다운로드](https://img.shields.io/badge/Rium%20Notch%201.0.14-Mac%20다운로드-1677d2?style=for-the-badge)](https://github.com/contentriumkorea/rium-notch/releases/download/v1.0.14/Rium-Notch-v1.0.14-macOS-arm64.dmg)
 
 macOS 14 이상과 Apple Silicon Mac이 필요합니다. DMG를 열어 **Rium Notch.app**을 **Applications** 폴더에 복사하세요. 기존 버전에서 자동 업데이트는 아직 검증되지 않아 직접 설치해야 합니다.
 
-앱은 자체 서명됐으며 Apple 공증을 받지 않아 macOS에서 실행이 차단될 수 있습니다. 다른 Mac에서의 설치와 실행은 아직 검증하지 않았습니다. [릴리스 및 체크섬 확인 →](https://github.com/contentriumkorea/rium-notch/releases/tag/v1.0.13)
+앱은 자체 서명됐으며 Apple 공증을 받지 않아 macOS에서 실행이 차단될 수 있습니다. 다른 Mac에서의 설치와 실행은 아직 검증하지 않았습니다. [릴리스 및 체크섬 확인 →](https://github.com/contentriumkorea/rium-notch/releases/tag/v1.0.14)
 
 ## 필요한 순간, 노치에서
 
@@ -39,7 +39,7 @@ Google Calendar와 Google Tasks, 받아쓰기, AirDrop 및 스크린샷 감시, 
 
 | 방식 | 사용 방법 |
 | :--- | :--- |
-| macOS DMG | [Rium Notch 1.0.13 다운로드](https://github.com/contentriumkorea/rium-notch/releases/download/v1.0.13/Rium-Notch-v1.0.13-macOS-arm64.dmg) · Apple Silicon, macOS 14 이상 |
+| macOS DMG | [Rium Notch 1.0.14 다운로드](https://github.com/contentriumkorea/rium-notch/releases/download/v1.0.14/Rium-Notch-v1.0.14-macOS-arm64.dmg) · Apple Silicon, macOS 14 이상 |
 | 기존 사용자 | 기존 버전에서 자동 업데이트는 검증되지 않았으므로 DMG로 직접 설치합니다. 기존 설정과 계정 연결의 유지 여부는 확인이 필요합니다. |
 | 소스 코드 | 현재 공개 저장소의 소스는 배포 앱의 최신 변경사항을 모두 포함하지 않습니다. |
 
@@ -49,9 +49,10 @@ Google Calendar와 Google Tasks, 받아쓰기, AirDrop 및 스크린샷 감시, 
 노치에 포인터 올리기 → 원하는 탭 선택 → 설정에서 사용할 기능 조정
 ```
 
-**실시간 번역**은 macOS 26 이상에서 사용할 수 있습니다. 노치 오른쪽의 **더보기**에서 **실시간 번역**을 열고 **Mac 소리** 또는 **마이크**를 선택한 뒤 **번역 시작**을 누르세요. 처음에는 영어를 한국어로 번역합니다. 두 언어를 바꾸거나 다른 언어를 선택할 수 있습니다.
+**실시간 번역**은 macOS 26 이상에서 별도 팝업으로 열립니다. 메뉴 막대의 **리움노치** 또는 노치 오른쪽 **더보기**에서 **실시간 번역**을 선택하세요. 화면 위쪽 중앙에 뜨는 창에서 **Mac 소리** 또는 **마이크**를 고르고 **번역 시작**을 누르세요. 기본값은 영어에서 한국어로 번역하는 설정입니다.
 
-- 노치를 열면 번역문 아래에 원문이 보입니다. 접으면 노치 바로 아래의 반투명 자막에 번역문만 표시됩니다.
+- 번역을 시작하면 조작부가 사라지고 번역문만 남습니다. 자막 위에 포인터를 올리면 원문과 언어 선택, 중지 버튼이 다시 보입니다.
+- 자막을 드래그해 원하는 위치로 옮길 수 있습니다. 화면 아래쪽에 공간이 부족하면 조작부가 자막 위로 열립니다. 팝업 오른쪽의 닫기 버튼을 누르면 번역도 중지됩니다.
 - 음성 인식 권한과 선택한 입력의 권한이 필요합니다. Mac 소리에는 화면 및 시스템 오디오 녹음 권한이, 마이크에는 마이크 권한이 필요합니다.
 - 선택한 언어의 기기 내 음성 인식과 번역 언어 설치가 필요합니다. 오디오와 자막은 기록으로 남기지 않습니다.
 - 입력이나 언어를 바꾸면 번역이 멈춥니다. 다시 시작하려면 **번역 시작**을 누르세요. **더보기**에서도 **번역 중지**를 선택할 수 있습니다.
