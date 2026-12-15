@@ -2,17 +2,17 @@
 <h1 align="center">Rium Notch</h1>
 <p align="center"><strong>macOS 노치에 담는 나만의 작업 공간</strong><br>음악, 에이전트 상태와 자주 쓰는 도구를 노치에서 만나는 오픈소스 앱</p>
 <p align="center"><a href="https://github.com/contentriumkorea/rium-notch/releases"><img src="https://img.shields.io/github/v/release/contentriumkorea/rium-notch" alt="Latest release"></a> <img src="https://img.shields.io/badge/macOS-14%2B%20%7C%20Apple%20silicon-blue" alt="macOS 14 이상, Apple silicon"> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License"></a></p>
-<p align="center"><a href="#빠르게-시작하기">설치하기</a> · <a href="https://github.com/contentriumkorea/rium-notch/releases/latest/download/Rium-Notch-v1.0.10-macOS-arm64.dmg">Mac 다운로드</a> · <a href="#사용-모습">사용 모습</a> · <a href="#적용-범위와-제한">상세 안내</a></p>
+<p align="center"><a href="#빠르게-시작하기">설치하기</a> · <a href="https://github.com/contentriumkorea/rium-notch/releases/download/v1.0.12/Rium-Notch-v1.0.12-macOS-arm64.dmg">Mac 다운로드</a> · <a href="#사용-모습">사용 모습</a> · <a href="#적용-범위와-제한">상세 안내</a></p>
 
 ---
 
 ## 빠르게 시작하기
 
-[![Rium Notch 1.0.10 다운로드](https://img.shields.io/badge/Rium%20Notch%201.0.10-Mac%20다운로드-1677d2?style=for-the-badge)](https://github.com/contentriumkorea/rium-notch/releases/latest/download/Rium-Notch-v1.0.10-macOS-arm64.dmg)
+[![Rium Notch 1.0.12 다운로드](https://img.shields.io/badge/Rium%20Notch%201.0.12-Mac%20다운로드-1677d2?style=for-the-badge)](https://github.com/contentriumkorea/rium-notch/releases/download/v1.0.12/Rium-Notch-v1.0.12-macOS-arm64.dmg)
 
 macOS 14 이상과 Apple Silicon Mac이 필요합니다. DMG를 열어 **Rium Notch.app**을 **Applications** 폴더에 복사하세요. 기존 버전에서 자동 업데이트는 아직 검증되지 않아 직접 설치해야 합니다.
 
-앱은 자체 서명됐으며 Apple 공증을 받지 않아 macOS에서 실행이 차단될 수 있습니다. 다른 Mac에서의 설치와 실행은 아직 검증하지 않았습니다. [릴리스 및 체크섬 확인 →](https://github.com/contentriumkorea/rium-notch/releases/tag/v1.0.10)
+앱은 자체 서명됐으며 Apple 공증을 받지 않아 macOS에서 실행이 차단될 수 있습니다. 다른 Mac에서의 설치와 실행은 아직 검증하지 않았습니다. [릴리스 및 체크섬 확인 →](https://github.com/contentriumkorea/rium-notch/releases/tag/v1.0.12)
 
 ## 필요한 순간, 노치에서
 
@@ -39,7 +39,7 @@ Google Calendar와 Google Tasks, 받아쓰기, AirDrop 및 스크린샷 감시, 
 
 | 방식 | 사용 방법 |
 | :--- | :--- |
-| macOS DMG | [Rium Notch 1.0.10 다운로드](https://github.com/contentriumkorea/rium-notch/releases/latest/download/Rium-Notch-v1.0.10-macOS-arm64.dmg) · Apple Silicon, macOS 14 이상 |
+| macOS DMG | [Rium Notch 1.0.12 다운로드](https://github.com/contentriumkorea/rium-notch/releases/download/v1.0.12/Rium-Notch-v1.0.12-macOS-arm64.dmg) · Apple Silicon, macOS 14 이상 |
 | 기존 사용자 | 기존 버전에서 자동 업데이트는 검증되지 않았으므로 DMG로 직접 설치합니다. 기존 설정과 계정 연결의 유지 여부는 확인이 필요합니다. |
 | 소스 코드 | 현재 공개 저장소의 소스는 배포 앱의 최신 변경사항을 모두 포함하지 않습니다. |
 
@@ -48,6 +48,10 @@ Google Calendar와 Google Tasks, 받아쓰기, AirDrop 및 스크린샷 감시, 
 ```text
 노치에 포인터 올리기 → 원하는 탭 선택 → 설정에서 사용할 기능 조정
 ```
+
+**작업** 탭에서는 뒤쪽 제목을 눌러 대화를 바꿀 수 있습니다. **Return 키**로 전송하고 **Shift + Return 키**로 줄을 바꿉니다. 닫은 작업은 해당 대화에 새 입력이나 활동이 생기면 다시 표시됩니다.
+
+Codex Desktop을 연동한 경우 진행 중인 작업을 마친 뒤 ChatGPT를 완전히 종료하고 다시 실행해 주세요. ChatGPT의 비동기 질문을 노치에서 닫으려면 해당 대화가 열려 있어야 하며 리움노치에 손쉬운 사용 권한이 필요합니다. 닫기가 확인되지 않은 질문은 노치에 남습니다.
 
 **일정과 할 일**에서 **Google 로그인**을 누르면 Google Calendar와 Google Tasks를 한 계정에 연결합니다. 처음 연결할 때는 Calendar API와 Tasks API를 활성화한 Google Cloud 프로젝트의 [데스크톱 앱 OAuth JSON](https://developers.google.com/identity/protocols/oauth2/native-app#creatingcred)을 선택합니다. 로그인과 권한 허용은 브라우저에서 한 번 진행합니다. 설정 파일과 로그인 정보는 이 Mac의 키체인에 보관합니다.
 
