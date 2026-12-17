@@ -2,24 +2,24 @@
 <h1 align="center">Rium Notch</h1>
 <p align="center"><strong>macOS 노치에 담는 나만의 작업 공간</strong><br>음악, 에이전트 상태와 자주 쓰는 도구를 노치에서 만나는 오픈소스 앱</p>
 <p align="center"><a href="https://github.com/contentriumkorea/rium-notch/releases"><img src="https://img.shields.io/github/v/release/contentriumkorea/rium-notch" alt="Latest release"></a> <img src="https://img.shields.io/badge/macOS-14%2B%20%7C%20Apple%20silicon-blue" alt="macOS 14 이상, Apple silicon"> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License"></a></p>
-<p align="center"><a href="#빠르게-시작하기">설치하기</a> · <a href="https://github.com/contentriumkorea/rium-notch/releases/download/v1.0.16/Rium-Notch-v1.0.16-macOS-arm64.dmg">Mac 다운로드</a> · <a href="#사용-모습">사용 모습</a> · <a href="#적용-범위와-제한">상세 안내</a></p>
+<p align="center"><a href="#빠르게-시작하기">설치하기</a> · <a href="https://github.com/contentriumkorea/rium-notch/releases/download/v1.0.17/Rium-Notch-v1.0.17-macOS-arm64.dmg">Mac 다운로드</a> · <a href="#사용-모습">사용 모습</a> · <a href="#적용-범위와-제한">상세 안내</a></p>
 
 ---
 
 ## 빠르게 시작하기
 
-[![Rium Notch 1.0.16 다운로드](https://img.shields.io/badge/Rium%20Notch%201.0.16-Mac%20다운로드-1677d2?style=for-the-badge)](https://github.com/contentriumkorea/rium-notch/releases/download/v1.0.16/Rium-Notch-v1.0.16-macOS-arm64.dmg)
+[![Rium Notch 1.0.17 다운로드](https://img.shields.io/badge/Rium%20Notch%201.0.17-Mac%20다운로드-1677d2?style=for-the-badge)](https://github.com/contentriumkorea/rium-notch/releases/download/v1.0.17/Rium-Notch-v1.0.17-macOS-arm64.dmg)
 
 macOS 14 이상과 Apple Silicon Mac이 필요합니다. DMG를 열어 **Rium Notch.app**을 **Applications** 폴더에 복사하세요. 기존 버전에서 자동 업데이트는 아직 검증되지 않아 직접 설치해야 합니다.
 
-앱은 자체 서명됐으며 Apple 공증을 받지 않아 macOS에서 실행이 차단될 수 있습니다. 다른 Mac에서의 설치와 실행은 아직 검증하지 않았습니다. [릴리스 및 체크섬 확인 →](https://github.com/contentriumkorea/rium-notch/releases/tag/v1.0.16)
+앱은 자체 서명됐으며 Apple 공증을 받지 않아 macOS에서 실행이 차단될 수 있습니다. 다른 Mac에서의 설치와 실행은 아직 검증하지 않았습니다. [릴리스 및 체크섬 확인 →](https://github.com/contentriumkorea/rium-notch/releases/tag/v1.0.17)
 
 ## 필요한 순간, 노치에서
 
 | 01 · 노치 | 02 · 미디어와 에이전트 | 03 · 빠른 도구 |
 | :--- | :--- | :--- |
 | **작업 중에도 가까이** | **상태를 한눈에** | **자주 쓰는 기능을 한곳에** |
-| 노치에 포인터를 올려 카드와 탭을 열고 홈 카드 표시와 탭 순서를 조정합니다. | 재생 정보와 Codex·Claude 활동을 확인합니다. | 실시간 번역, 날씨, 일정, 인터넷 속도 측정과 파일 보관함을 사용합니다. |
+| 노치에 포인터를 올려 카드와 탭을 열고 홈 카드 표시와 탭 순서를 조정합니다. | 재생 정보와 Codex·Claude 활동을 확인합니다. | 실시간 번역, 날씨, 일정, 시스템 모니터링, 인터넷 속도 측정과 파일 보관함을 사용합니다. |
 
 ## 사용 모습
 
@@ -39,7 +39,7 @@ Google Calendar와 Google Tasks, 받아쓰기, AirDrop 및 스크린샷 감시, 
 
 | 방식 | 사용 방법 |
 | :--- | :--- |
-| macOS DMG | [Rium Notch 1.0.16 다운로드](https://github.com/contentriumkorea/rium-notch/releases/download/v1.0.16/Rium-Notch-v1.0.16-macOS-arm64.dmg) · Apple Silicon, macOS 14 이상 |
+| macOS DMG | [Rium Notch 1.0.17 다운로드](https://github.com/contentriumkorea/rium-notch/releases/download/v1.0.17/Rium-Notch-v1.0.17-macOS-arm64.dmg) · Apple Silicon, macOS 14 이상 |
 | 기존 사용자 | 기존 버전에서 자동 업데이트는 검증되지 않았으므로 DMG로 직접 설치합니다. 기존 설정과 계정 연결의 유지 여부는 확인이 필요합니다. |
 | 소스 코드 | 현재 공개 저장소의 소스는 배포 앱의 최신 변경사항을 모두 포함하지 않습니다. |
 
@@ -48,6 +48,8 @@ Google Calendar와 Google Tasks, 받아쓰기, AirDrop 및 스크린샷 감시, 
 ```text
 노치에 포인터 올리기 → 원하는 탭 선택 → 설정에서 사용할 기능 조정
 ```
+
+**시스템 모니터링 상세 보기**에서 CPU, GPU, RAM 사용률과 최근 변화를 한눈에 볼 수 있습니다. GPU 행에는 Mac 전체의 GPU 사용률과 모델명이 표시됩니다. 사용률을 읽을 수 없을 때는 ‘—’로 표시됩니다.
 
 **실시간 번역**은 macOS 26 이상에서 별도 팝업으로 열립니다. 메뉴 막대의 **리움노치** 또는 노치 오른쪽 **더보기**에서 **실시간 번역**을 선택하세요. 화면 위쪽 중앙에 뜨는 창에서 **Mac 소리** 또는 **마이크**를 고르고 **번역 시작**을 누르세요. 기본값은 영어에서 한국어로 번역하는 설정입니다.
 
